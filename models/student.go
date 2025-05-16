@@ -1,7 +1,7 @@
 package models
 
 type Student struct {
-    ID     int
-    Name   string
-    Grades []int
+	ID     int
+	Name   string
+	Grades []int
 }
