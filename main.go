@@ -55,4 +55,12 @@ func main() {
 		fmt.Printf("\n%s - %s\n", course.Code, course.Title)
 		fmt.Print(report.GenerateReport(course.Students, eval))
 	}
+
+	failing := filters.FilterStudents(students, filters.IsFailing(eval))
+
+	fmt.Println("\nFailing students: ")
+
+	for _, s := range failing {
+		fmt.Println("-", s.Name)
+	}
 }
